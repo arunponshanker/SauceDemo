@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build & Test artifacts
+reports/
+screenshots/
+allure-results/
+test-results/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Java/Maven (existing project)
+target/
+.classpath
+.project
+.settings/
+
+# Environment
+.env
+.env.local
